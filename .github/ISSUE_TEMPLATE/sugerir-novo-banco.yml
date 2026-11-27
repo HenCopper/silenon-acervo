@@ -1,0 +1,25 @@
+name: Sugerir novo caderno de questões
+description: Peça a inclusão de uma nova prova oficial ou lista de questões no acervo
+title: "[Sugestão] "
+labels: ["novo-banco"]
+body:
+  - type: input
+    id: nome
+    attributes:
+      label: Prova ou exame
+      placeholder: "Ex.: ENEM 2025 (1º Dia) ou FUVEST 2026"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link oficial da prova e do gabarito
+      placeholder: "https://..."
+    validations:
+      required: false
+  - type: textarea
+    id: obs
+    attributes:
+      label: Observações
+    validations:
+      required: false

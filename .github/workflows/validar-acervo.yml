@@ -1,0 +1,44 @@
+name: Validar Acervo Silenon
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validar catalog.json, índices e pacotes .zip
+        run: |
+          python3 - << 'EOF'
+          import json, os, zipfile
+
+          with open("catalog.json", encoding="utf-8") as f:
+              catalog = json.load(f)
+          assert isinstance(catalog, list) and len(catalog) > 0, "catalog.json vazio ou inválido"
+
+          seen_ids = set()
+          for item in catalog:
+              cid = item["id"]
+              assert cid not in seen_ids, f"ID duplicado: {cid}"
+              seen_ids.add(cid)
+              zip_path = item["zipUrl"]
+              assert os.path.exists(zip_path), f"Arquivo não encontrado: {zip_path}"
+              with zipfile.ZipFile(zip_path) as zf:
+                  bad = zf.testzip()
+                  assert bad is None, f"Arquivo corrompido em {zip_path}: {bad}"
+                  names = set(zf.namelist())
+                  assert "manifest.json" in names, f"Falta manifest.json em {zip_path}"
+                  assert "question_bank.json" in names, f"Falta question_bank.json em {zip_path}"
+          print(f"OK: {len(catalog)} cadernos validados com sucesso.")
+          EOF

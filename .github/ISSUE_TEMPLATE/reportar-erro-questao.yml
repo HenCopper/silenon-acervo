@@ -1,0 +1,26 @@
+name: Reportar erro em questão
+description: Avise sobre erro de texto, imagem faltando ou gabarito divergente em algum caderno
+title: "[Erro] "
+labels: ["revisao-questao"]
+body:
+  - type: input
+    id: caderno
+    attributes:
+      label: Qual caderno ou prova?
+      placeholder: "Ex.: ENEM 2026 (1º Dia)"
+    validations:
+      required: true
+  - type: input
+    id: questao
+    attributes:
+      label: Número da questão
+      placeholder: "Ex.: Questão 24"
+    validations:
+      required: true
+  - type: textarea
+    id: detalhes
+    attributes:
+      label: O que está errado?
+      description: Descreva claramente o erro encontrado e, se possível, como deveria ficar.
+    validations:
+      required: true
