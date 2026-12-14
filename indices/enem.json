@@ -16,6 +16,34 @@
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
     },
     {
+      "id": "enem-2026-dia2-caderno7-azul",
+      "title": "ENEM 2026 (2º Dia)",
+      "bank": "INEP / ENEM",
+      "year": 2026,
+      "day": 2,
+      "questionCount": 89,
+      "validQuestionCount": 89,
+      "hasForeignLanguageOptions": false,
+      "triCalibrated": false,
+      "description": "Prova do 2º dia do ENEM 2026 (Caderno 7 Azul), abrangendo Ciências da Natureza e Matemática (questão 159 anulada omitida), com figuras em WebP e gabarito oficial.",
+      "zipUrl": "bancos/oficiais/enem/2026/ENEM_2026_Dia2_Caderno7_Azul.zip",
+      "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "id": "enem-2025-dia1-caderno1-azul",
+      "title": "ENEM 2025 (1º Dia)",
+      "bank": "INEP / ENEM",
+      "year": 2025,
+      "day": 1,
+      "questionCount": 95,
+      "validQuestionCount": 90,
+      "hasForeignLanguageOptions": true,
+      "triCalibrated": true,
+      "description": "Prova completa do 1º dia do ENEM 2025 (Caderno 1 Azul), cobrindo Linguagens (Inglês e Espanhol) e Ciências Humanas, calibrada com os microdados TRI oficiais do INEP.",
+      "zipUrl": "bancos/oficiais/enem/2025/ENEM_2025_Dia1_Caderno1_Azul.zip",
+      "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
       "id": "enem-2025-dia2-caderno8-verde",
       "title": "ENEM 2025 (2º Dia)",
       "bank": "INEP / ENEM",
@@ -30,6 +58,20 @@
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
     },
     {
+      "id": "enem-2024-dia1-caderno1-azul",
+      "title": "ENEM 2024 (1º Dia)",
+      "bank": "INEP / ENEM",
+      "year": 2024,
+      "day": 1,
+      "questionCount": 95,
+      "validQuestionCount": 90,
+      "hasForeignLanguageOptions": true,
+      "triCalibrated": true,
+      "description": "Prova completa do 1º dia do ENEM 2024 (Caderno 1 Azul), cobrindo Linguagens (Inglês e Espanhol) e Ciências Humanas, calibrada com os microdados TRI oficiais do INEP.",
+      "zipUrl": "bancos/oficiais/enem/2024/ENEM_2024_Dia1_Caderno1_Azul.zip",
+      "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
       "id": "enem-2024-dia2-caderno7-azul",
       "title": "ENEM 2024 (2º Dia)",
       "bank": "INEP / ENEM",
@@ -41,6 +83,20 @@
       "triCalibrated": true,
       "description": "Prova completa do 2º dia do ENEM 2024 (Caderno 7 Azul), abrangendo Ciências da Natureza e Matemática, calibrada com os microdados TRI oficiais do INEP.",
       "zipUrl": "bancos/oficiais/enem/2024/ENEM_2024_Dia2_Caderno7_Azul.zip",
+      "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
+    },
+    {
+      "id": "enem-2023-dia1-caderno1-azul",
+      "title": "ENEM 2023 (1º Dia)",
+      "bank": "INEP / ENEM",
+      "year": 2023,
+      "day": 1,
+      "questionCount": 95,
+      "validQuestionCount": 90,
+      "hasForeignLanguageOptions": true,
+      "triCalibrated": true,
+      "description": "Prova completa do 1º dia do ENEM 2023 (Caderno 1 Azul), cobrindo Linguagens (Inglês e Espanhol) e Ciências Humanas, calibrada com os microdados TRI oficiais do INEP.",
+      "zipUrl": "bancos/oficiais/enem/2023/ENEM_2023_Dia1_Caderno1_Azul.zip",
       "sourceUrl": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/enem/provas-e-gabaritos"
     },
     {
